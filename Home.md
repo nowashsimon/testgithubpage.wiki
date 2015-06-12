@@ -11,7 +11,9 @@ line3
 line4_for_two_spaces  
 line4_for_3_spaces   
 
-> 再來就是看強調區塊，強調區塊也需要簡單一點。我用 > 就好了吧。
+> 再來就是看強調區塊，強調區塊也需要簡單一點。我用 > 就好了吧。2 space 看有沒有用  
+> 接下來是3 space    
+> 最後一行。
 
 # 再來看看code的的顯示
 ## python
