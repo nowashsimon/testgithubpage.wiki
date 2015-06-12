@@ -1,6 +1,12 @@
 Welcome to the testgithubpage wiki!
 # 先試試看中文如何
 如果中文顯示得ok，那就可以考慮一下。
+看來是還不錯啦。
+和一般wiki一樣，line都會join起來。
+試一個例子。
+line1
+line2
+line3
 
 # 再來看看code的的顯示
 ## python
