@@ -19,9 +19,12 @@ line4_for_3_spaces
 
 # 再來看看code的的顯示
 ## python
+
+``` python
     class MY:
        def __init__(self):
            print "init"
+```
 
 ``` c 
     int a;
