@@ -22,3 +22,9 @@ line4_for_3_spaces
     class MY:
        def __init__(self):
            print "init"
+
+``` c 
+    int a;
+    for(i=0; i<=4; i++ ) {
+    }
+```
